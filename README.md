@@ -1,4 +1,6 @@
 # `contracts`
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fcontract.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fcontract?ref=badge_shield)
+
 
 The smart contracts that power the Hop Exchange.
 
@@ -220,3 +222,7 @@ npm run deploy
 - Why do my Optimism deployments and transactions sometimes hang?
 
   - Optimism seems to have introduced a denylist for some addresses on their public chain. Addresses that have interacted with their old public chain have seemingly been denylisted on their newest one.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fcontract.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fcontract?ref=badge_large)
